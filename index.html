@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SapienTrina — Learn Smarter. Grow Further.</title>
+  <meta
+    name="description"
+    content="SapienTrina is a student-focused digital learning platform offering learning resources, simplified study guides, practice activities, and progress tools."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       HERO FRAME & NAVIGATION (Full-Screen White Orbital Hero)
+       ===================================================================== -->
+  <div class="hero-outer" id="hero">
+    <div class="hero-frame">
+      <!-- Concentric Dotted Orbital Arcs -->
+      <svg class="hero-orbits" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <circle cx="600" cy="400" r="320" stroke="#E2E4EC" stroke-width="1.2" stroke-dasharray="4 5" />
+        <circle cx="600" cy="400" r="460" stroke="#E2E4EC" stroke-width="1.2" stroke-dasharray="4 5" />
+        <circle cx="600" cy="400" r="600" stroke="#E5E7EE" stroke-width="1.2" stroke-dasharray="4 5" />
+        <ellipse cx="600" cy="400" rx="230" ry="520" stroke="#E5E7EE" stroke-width="1.2" stroke-dasharray="4 5" />
+        <ellipse cx="600" cy="400" rx="430" ry="520" stroke="#E8E9F0" stroke-width="1.1" stroke-dasharray="4 5" />
+      </svg>
+
+      <!-- Minimal Full-Width Header -->
+      <header class="site-header">
+        <nav class="nav-bar" aria-label="Primary navigation">
+          <a href="#hero" class="brand-logo" aria-label="SapienTrina Home">
+            <span>SapienTrina</span><sup class="brand-ring" aria-hidden="true">°</sup>
+          </a>
+
+          <div class="nav-pills">
+            <a href="#hero" class="nav-link is-active">Home</a>
+            <a href="#features" class="nav-link">Features</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#how-it-works" class="nav-link">How It Works</a>
+            <a href="#pricing" class="nav-link">Pricing</a>
+            <a href="#faq" class="nav-link">FAQ</a>
+          </div>
+
+          <div class="nav-actions">
+            <button type="button" class="nav-signin-btn" data-modal-open="login">
+              <span>Login</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </nav>
+
+        <!-- Responsive Mobile Drawer -->
+        <div class="mobile-menu" id="mobile-menu">
+          <a href="#hero" class="nav-link">Home</a>
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+          <div class="mobile-menu-actions">
+            <button type="button" class="btn btn-secondary" data-modal-open="login">Login</button>
+            <button type="button" class="btn btn-dark" data-modal-open="signup" data-plan="free">
+              Get Started
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Centerpiece -->
+      <section class="hero-content" aria-labelledby="hero-heading">
+        <img
+          src="assets/hero-heart.png"
+          alt=""
+          class="hero-float hero-float--heart"
+          aria-hidden="true"
+        />
+        <img
+          src="assets/hero-sprout.png"
+          alt=""
+          class="hero-float hero-float--sprout"
+          aria-hidden="true"
+        />
+
+        <p class="hero-kicker">
+          Your student<br />companion for<br />learning
+        </p>
+
+        <h1 class="hero-display" id="hero-heading">
+          <span class="hero-line hero-line--top">
+            <span class="hero-word">LEARN</span>
+            <span class="hero-avatar-spacer" aria-hidden="true"></span>
+            <button type="button" class="hero-cta-pill" data-modal-open="signup" data-plan="free">
+              <span>Get Started</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </button>
+          </span>
+          <span class="hero-line hero-line--bottom">
+            <span class="hero-word">SMARTER!</span>
+            <img
+              src="assets/hero-student-sitting-v2.png"
+              alt="SapienTrina student sitting and studying"
+              class="hero-student-sitting"
+            />
+          </span>
+        </h1>
+      </section>
+
+      <!-- Bottom Fanned 3-Card Deck + Prev/Next Controls -->
+      <div class="hero-stage" aria-label="SapienTrina learning categories">
+        <button
+          type="button"
+          class="carousel-arrow-btn carousel-arrow-btn--prev"
+          id="hero-card-prev"
+          aria-label="Previous learning card"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+        </button>
+
+        <div class="hero-card-deck" id="hero-card-deck">
+          <article class="deck-card deck-card--yellow is-left" data-deck-index="0" tabindex="0">
+            <img src="assets/hero-cell-orb.png" alt="" class="deck-card-orb" aria-hidden="true" />
+            <span class="deck-card-side-label">Study Guides</span>
+            <div class="deck-card-center-body">
+              <h2>Study Guides</h2>
+              <p>Simplified notes and clear explanations across subjects</p>
+            </div>
+          </article>
+
+          <article class="deck-card deck-card--pink is-center" data-deck-index="1" tabindex="0">
+            <img src="assets/hero-cell-orb.png" alt="" class="deck-card-orb" aria-hidden="true" />
+            <span class="deck-card-side-label">Resources</span>
+            <div class="deck-card-center-body">
+              <h2>Resources</h2>
+              <p>Organized materials and tools to grow at your own pace</p>
+            </div>
+          </article>
+
+          <article class="deck-card deck-card--blue is-right" data-deck-index="2" tabindex="0">
+            <img src="assets/hero-cell-orb.png" alt="" class="deck-card-orb" aria-hidden="true" />
+            <span class="deck-card-side-label">Quizzes</span>
+            <div class="deck-card-center-body">
+              <h2>Quizzes</h2>
+              <p>Practice activities and quick self-assessments</p>
+            </div>
+          </article>
+        </div>
+
+        <button
+          type="button"
+          class="carousel-arrow-btn carousel-arrow-btn--next"
+          id="hero-card-next"
+          aria-label="Next learning card"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         FEATURES SECTION (Asymmetric Bento)
+         =================================================================== -->
+    <section class="section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header section-header--left reveal">
+          <h2 class="section-title" id="features-heading">Everything You Need to Learn Better</h2>
+          <p class="section-desc">
+            SapienTrina brings together organized study materials, simplified guides, practice activities,
+            and progress tracking in one student-friendly workspace.
+          </p>
+        </div>
+
+        <div class="features-bento">
+          <!-- 1. Learning Resources (Wide) -->
+          <article class="feature-card feature-card--wide reveal">
+            <div>
+              <div class="feature-meta">
+                <span class="feature-index">01</span>
+                <span class="accent-dot accent-dot--pink" aria-hidden="true"></span>
+              </div>
+              <h3>Learning Resources</h3>
+              <p>
+                Access organized learning materials and educational resources that support students
+                across different subjects without the clutter.
+              </p>
+            </div>
+            <div class="feature-tags" aria-hidden="true">
+              <span class="subject-chip">Mathematics</span>
+              <span class="subject-chip">Science</span>
+              <span class="subject-chip">Reading &amp; Writing</span>
+              <span class="subject-chip">Social Studies</span>
+            </div>
+          </article>
+
+          <!-- 2. Simplified Study Guides -->
+          <article class="feature-card reveal">
+            <div>
+              <div class="feature-meta">
+                <span class="feature-index">02</span>
+                <span class="accent-dot accent-dot--yellow" aria-hidden="true"></span>
+              </div>
+              <h3>Simplified Study Guides</h3>
+              <p>
+                Understand complex lessons faster through organized, simplified study guides
+                and clear explanations.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. Practice Activities -->
+          <article class="feature-card reveal">
+            <div>
+              <div class="feature-meta">
+                <span class="feature-index">03</span>
+                <span class="accent-dot accent-dot--blue" aria-hidden="true"></span>
+              </div>
+              <h3>Practice Activities</h3>
+              <p>
+                Apply what you have learned through structured educational activities
+                that reinforce core concepts.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. Quizzes and Self-Assessment (Wide) -->
+          <article class="feature-card feature-card--wide reveal">
+            <div>
+              <div class="feature-meta">
+                <span class="feature-index">04</span>
+                <span class="accent-dot accent-dot--blue" aria-hidden="true"></span>
+              </div>
+              <h3>Quizzes and Self-Assessment</h3>
+              <p>
+                Check your understanding and review key takeaways with quick, focused quizzes
+                built for independent study.
+              </p>
+            </div>
+          </article>
+
+          <!-- 5. Learning Progress -->
+          <article class="feature-card reveal">
+            <div>
+              <div class="feature-meta">
+                <span class="feature-index">05</span>
+                <span class="accent-dot accent-dot--green" aria-hidden="true"></span>
+              </div>
+              <h3>Learning Progress</h3>
+              <p>
+                Monitor your learning activities and progress through clear visual indicators
+                and completion bars.
+              </p>
+            </div>
+            <div aria-hidden="true">
+              <div class="progress-label-row">
+                <span>Module Completion</span>
+                <span>78%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width:78%;"></div></div>
+            </div>
+          </article>
+
+          <!-- 6. Premium Learning Experience (Wide Highlight) -->
+          <article class="feature-card feature-card--premium reveal">
+            <div>
+              <div class="feature-meta">
+                <span class="feature-index">06</span>
+                <span class="premium-pill">PHP 99 / month</span>
+              </div>
+              <h3>Premium Learning Experience</h3>
+              <p>
+                Unlock additional learning resources and enhanced features designed to support
+                students who want even more from their study routine.
+              </p>
+            </div>
+            <div>
+              <a href="#pricing" class="btn btn-dark">
+                <span>View Plans</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         HOW IT WORKS SECTION
+         =================================================================== -->
+    <section class="section section--tinted" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="how-heading">Start Learning in a Few Simple Steps</h2>
+          <p class="section-desc">
+            Getting started with SapienTrina takes just a few moments so you can focus on studying.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-number">1</div>
+            <h3>Create Your Account</h3>
+            <p>Register for a SapienTrina account and get started on the free plan.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number">2</div>
+            <h3>Explore Learning Materials</h3>
+            <p>Discover available learning resources, simplified guides, and activities.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number">3</div>
+            <h3>Learn and Practice</h3>
+            <p>Study lessons, participate in activities, and take quizzes to review your understanding.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number">4</div>
+            <h3>Track Your Progress</h3>
+            <p>Monitor your learning activities and continue improving at your own pace.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PRODUCT SHOWCASE SECTION (Interactive Tabs + Live Mockup)
+         =================================================================== -->
+    <section class="section" id="showcase" aria-labelledby="showcase-heading">
+      <div class="container">
+        <div class="section-header section-header--left reveal">
+          <h2 class="section-title" id="showcase-heading">A Learning Experience Designed for Students</h2>
+          <p class="section-desc">
+            Switch between views below to explore how SapienTrina organizes resources, guides,
+            quizzes, and progress in one clean interface.
+          </p>
+        </div>
+
+        <div class="showcase-tabs" role="tablist" aria-label="SapienTrina interface views">
+          <button type="button" class="showcase-tab is-active" role="tab" aria-selected="true" data-tab="dashboard">Student Dashboard</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-tab="resources">Learning Resources</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-tab="guide">Study Guide</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-tab="quiz">Quiz &amp; Practice</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-tab="progress">Learning Progress</button>
+        </div>
+
+        <div class="showcase-window reveal">
+          <aside class="showcase-sidebar" aria-label="App preview sidebar">
+            <div class="showcase-sidebar-brand">
+              <span>SapienTrina<sup class="brand-ring" aria-hidden="true">°</sup></span>
+            </div>
+            <button type="button" class="sidebar-item is-active" data-tab="dashboard">Student Dashboard</button>
+            <button type="button" class="sidebar-item" data-tab="resources">Learning Resources</button>
+            <button type="button" class="sidebar-item" data-tab="guide">Study Guide</button>
+            <button type="button" class="sidebar-item" data-tab="quiz">Quiz &amp; Practice</button>
+            <button type="button" class="sidebar-item" data-tab="progress">Learning Progress</button>
+          </aside>
+
+          <div class="showcase-main">
+            <!-- Panel 1: Student Dashboard -->
+            <div class="showcase-panel is-active" data-panel="dashboard">
+              <div class="panel-top">
+                <div>
+                  <h3>Student Dashboard</h3>
+                  <p class="ui-card-meta">Your central hub for daily study resources and activities.</p>
+                </div>
+                <span class="subject-chip" style="background:var(--primary-soft); color:var(--primary-dark); border-color:transparent;">Active Workspace</span>
+              </div>
+              <div class="panel-cards-grid">
+                <div class="ui-card">
+                  <div class="ui-card-title">Continue Study Guide</div>
+                  <div class="ui-card-meta">Introduction to Cellular Biology • Simplified notes</div>
+                  <div class="progress-track"><div class="progress-fill" style="width: 68%;"></div></div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title">Upcoming Practice Activity</div>
+                  <div class="ui-card-meta">Linear Equations Practice Set • 8 items</div>
+                  <div class="progress-track"><div class="progress-fill progress-fill--success" style="width: 45%;"></div></div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title">Self-Assessment Quiz</div>
+                  <div class="ui-card-meta">Review key concepts after finishing your reading.</div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title">Resource Library</div>
+                  <div class="ui-card-meta">Browse organized study materials by subject.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Learning Resources -->
+            <div class="showcase-panel" data-panel="resources">
+              <div class="panel-top">
+                <div>
+                  <h3>Learning Resources Interface</h3>
+                  <p class="ui-card-meta">Structured materials organized by subject and topic.</p>
+                </div>
+              </div>
+              <div class="panel-cards-grid">
+                <div class="ui-card">
+                  <div class="ui-card-title">Science &amp; Biology</div>
+                  <div class="ui-card-meta">Foundational readings, diagrams, and topic summaries.</div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title">Mathematics</div>
+                  <div class="ui-card-meta">Step-by-step problem walkthroughs and formulas.</div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title">Language &amp; Communication</div>
+                  <div class="ui-card-meta">Reading comprehension and structured writing guides.</div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title">Study Skills</div>
+                  <div class="ui-card-meta">Note-taking frameworks and exam review checklists.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Study Guide -->
+            <div class="showcase-panel" data-panel="guide">
+              <div class="panel-top">
+                <div>
+                  <h3>Study Guide Interface</h3>
+                  <p class="ui-card-meta">Clear, digestible explanations designed for focused reading.</p>
+                </div>
+              </div>
+              <div class="ui-card">
+                <div class="ui-card-title">Lesson Summary: Photosynthesis Essentials</div>
+                <div class="ui-card-meta">
+                  Plants convert light energy into chemical energy inside chloroplasts. The process takes place in two main stages:
+                  light-dependent reactions and the Calvin cycle.
+                </div>
+              </div>
+              <div class="panel-cards-grid">
+                <div class="ui-card">
+                  <div class="ui-card-title">Key Takeaway 1</div>
+                  <div class="ui-card-meta">Chlorophyll absorbs light energy to initiate electron transport.</div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title">Key Takeaway 2</div>
+                  <div class="ui-card-meta">Carbon dioxide is fixed into glucose during the Calvin cycle.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 4: Quiz & Practice -->
+            <div class="showcase-panel" data-panel="quiz">
+              <div class="panel-top">
+                <div>
+                  <h3>Quiz and Practice Interface</h3>
+                  <p class="ui-card-meta">Try an interactive self-assessment question below.</p>
+                </div>
+              </div>
+              <div class="ui-card">
+                <div class="ui-card-title">Sample Check: Which organelle is primarily responsible for producing ATP in eukaryotic cells?</div>
+                <div class="quiz-options" id="demo-quiz-options">
+                  <button type="button" class="quiz-option" data-correct="false">Golgi apparatus</button>
+                  <button type="button" class="quiz-option" data-correct="true">Mitochondrion</button>
+                  <button type="button" class="quiz-option" data-correct="false">Ribosome</button>
+                </div>
+                <div class="quiz-feedback" id="demo-quiz-feedback" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <!-- Panel 5: Learning Progress -->
+            <div class="showcase-panel" data-panel="progress">
+              <div class="panel-top">
+                <div>
+                  <h3>Learning Progress Interface</h3>
+                  <p class="ui-card-meta">Visual overview of completed guides, activities, and quizzes.</p>
+                </div>
+              </div>
+              <div class="panel-cards-grid">
+                <div class="ui-card">
+                  <div class="ui-card-title" style="display:flex; justify-content:space-between;">
+                    <span>Study Guides Read</span><span style="color:var(--primary-dark);">82%</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill" style="width: 82%;"></div></div>
+                  <div class="ui-card-meta">Consistent progress across active modules</div>
+                </div>
+                <div class="ui-card">
+                  <div class="ui-card-title" style="display:flex; justify-content:space-between;">
+                    <span>Practice &amp; Quizzes</span><span style="color:#16a34a;">74%</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill progress-fill--success" style="width: 74%;"></div></div>
+                  <div class="ui-card-meta">Self-assessments completed and reviewed</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ABOUT SAPIENTRINA SECTION
+         =================================================================== -->
+    <section class="section section--tinted" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-copy reveal">
+            <div>
+              <h2 class="section-title" id="about-heading">Learning Made More Accessible</h2>
+              <p>
+                SapienTrina is built around the idea that students should have access to convenient
+                and affordable learning support.
+              </p>
+              <p>
+                Our platform aims to make studying more organized, understandable, and accessible
+                by bringing learning resources and study tools together in one digital experience.
+              </p>
+            </div>
+            <div class="about-student-stage" aria-hidden="true">
+              <img
+                src="assets/student-standing.png"
+                alt=""
+                class="about-student-fig"
+              />
+              <span class="student-ground-shadow"></span>
+            </div>
+          </div>
+
+          <div class="values-list reveal">
+            <div class="value-row">
+              <span class="value-index">01</span>
+              <div>
+                <h4>Accessibility</h4>
+                <p>Learning materials available whenever and wherever students study.</p>
+              </div>
+            </div>
+
+            <div class="value-row">
+              <span class="value-index">02</span>
+              <div>
+                <h4>Affordability</h4>
+                <p>Free core access and a student-friendly PHP 99/month Premium option.</p>
+              </div>
+            </div>
+
+            <div class="value-row">
+              <span class="value-index">03</span>
+              <div>
+                <h4>Student Empowerment</h4>
+                <p>Tools built to help learners study independently with confidence.</p>
+              </div>
+            </div>
+
+            <div class="value-row">
+              <span class="value-index">04</span>
+              <div>
+                <h4>Continuous Learning</h4>
+                <p>Encouraging steady improvement through practice and self-review.</p>
+              </div>
+            </div>
+
+            <div class="value-row">
+              <span class="value-index">05</span>
+              <div>
+                <h4>Innovation</h4>
+                <p>Thoughtful digital design that simplifies how students organize and absorb lessons.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PRICING SECTION
+         =================================================================== -->
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="pricing-heading">Choose How You Learn</h2>
+          <p class="section-desc">
+            Start with free learning access or upgrade to Premium for additional learning benefits.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Free Plan -->
+          <article class="pricing-card reveal">
+            <div>
+              <h3 class="pricing-name">Free</h3>
+              <div class="pricing-price">
+                <span class="pricing-amount">PHP 0</span>
+                <span class="pricing-billing">Free</span>
+              </div>
+              <p class="pricing-desc">
+                Start exploring SapienTrina and access basic learning features.
+              </p>
+            </div>
+
+            <ul class="pricing-features">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>Basic learning access</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>Available basic educational resources</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>Basic study support</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn-secondary" data-modal-open="signup" data-plan="free">
+              Get Started for Free
+            </button>
+          </article>
+
+          <!-- Premium Plan -->
+          <article class="pricing-card pricing-card--premium reveal">
+            <div>
+              <span class="pricing-badge">Recommended</span>
+              <h3 class="pricing-name">Premium</h3>
+              <div class="pricing-price">
+                <span class="pricing-amount">PHP 99</span>
+                <span class="pricing-billing">Per month</span>
+              </div>
+              <p class="pricing-desc">
+                Enhance your learning experience with additional resources and features.
+              </p>
+            </div>
+
+            <ul class="pricing-features">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>Additional learning resources</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>Enhanced learning experience</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>Additional premium features</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn-dark" data-modal-open="signup" data-plan="premium">
+              <span>Upgrade to Premium</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FAQ SECTION
+         =================================================================== -->
+    <section class="section section--tinted" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What is SapienTrina?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>
+                  SapienTrina is a digital learning platform designed to provide students with learning
+                  resources, study support, and educational tools.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Is SapienTrina free?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>
+                  SapienTrina offers a free plan. Students may also choose to subscribe to Premium
+                  for PHP 99 per month.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What does Premium offer?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>
+                  Premium provides additional learning resources and enhanced features compared
+                  with the free experience.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Who can use SapienTrina?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>
+                  SapienTrina is designed for students who want accessible learning resources
+                  and study support.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I get started?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>
+                  Create an account and begin exploring the available learning resources.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FINAL CALL TO ACTION
+         =================================================================== -->
+    <section class="section" id="cta" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <svg class="cta-orbits" viewBox="0 0 600 320" fill="none" aria-hidden="true">
+            <circle cx="520" cy="160" r="140" stroke="rgba(255,255,255,0.14)" stroke-width="1.2" stroke-dasharray="4 5" />
+            <circle cx="520" cy="160" r="220" stroke="rgba(255,255,255,0.1)" stroke-width="1.2" stroke-dasharray="4 5" />
+            <circle cx="80" cy="160" r="160" stroke="rgba(255,255,255,0.1)" stroke-width="1.2" stroke-dasharray="4 5" />
+          </svg>
+          <div class="cta-banner-inner">
+            <h2 id="cta-heading">Your Next Learning Journey Starts Here</h2>
+            <p>
+              Take the first step toward a more organized, accessible, and engaging learning experience.
+            </p>
+            <button type="button" class="btn btn-accent" data-modal-open="signup" data-plan="free">
+              <span>Start Learning for Free</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </button>
+          </div>
+          <img
+            src="assets/student-walking.png"
+            alt=""
+            class="cta-student-fig"
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo">
+            <span>SapienTrina</span><sup class="brand-ring" aria-hidden="true">°</sup>
+          </a>
+          <p>
+            Helping students learn, practice, and grow through accessible digital learning.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-modal-open="privacy">Privacy Policy</button></li>
+            <li><button type="button" data-modal-open="terms">Terms and Conditions</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright SapienTrina. All rights reserved.</span>
+        <span>Built for students.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       ACCESSIBLE MODALS (Login, Get Started, Privacy Policy, Terms)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Modal</h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
